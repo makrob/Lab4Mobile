@@ -1,4 +1,4 @@
-package com.example.lab4mobile.ui.theme
+package com.example.lab4mobile.ui.screens.theme
 
 import androidx.compose.ui.graphics.Color
 
