@@ -10,9 +10,11 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.lab4mobile.navigation.NavigationActions
+import com.example.lab4mobile.utils.Constants
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -22,7 +24,7 @@ fun AboutScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("О приложении") },
+                title = { Text(Constants.ABOUT) },
                 navigationIcon = {
                     IconButton(onClick = { navigationActions.navigateBack() }) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад")
@@ -54,7 +56,7 @@ fun AboutScreen(
             Spacer(modifier = Modifier.height(24.dp))
 
             Text(
-                text = "Рекомендации по городу",
+                text = Constants.APP_NAME,
                 fontSize = 24.sp,
                 style = MaterialTheme.typography.headlineMedium
             )
@@ -62,7 +64,7 @@ fun AboutScreen(
             Spacer(modifier = Modifier.height(8.dp))
 
             Text(
-                text = "Версия 1.0.0",
+                text = Constants.VERSION,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f)
             )
@@ -79,7 +81,7 @@ fun AboutScreen(
                     modifier = Modifier.padding(16.dp)
                 ) {
                     Text(
-                        text = "О приложении",
+                        text = Constants.ABOUT,
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.primary
                     )
@@ -95,7 +97,7 @@ fun AboutScreen(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "• Более 20 проверенных мест\n• Актуальные адреса и часы работы\n• Подробные описания\n• Удобная навигация по категориям",
+                        text = "• Актуальные адреса и часы работы\n• Подробные описания\n• Удобная навигация по категориям",
                         style = MaterialTheme.typography.bodyMedium
                     )
                 }
