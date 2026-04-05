@@ -9,9 +9,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
-import androidx.compose.material3.Surface
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Row
 import com.example.lab4mobile.navigation.*
 import com.example.lab4mobile.ui.screens.theme.Lab4mobileTheme
 import androidx.compose.material.icons.Icons
@@ -24,6 +21,9 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.platform.LocalDensity
+import kotlin.math.roundToInt
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -45,20 +45,21 @@ fun MainScreen() {
     val navController = rememberNavController()
     val navigationActions = rememberNavigationActions(navController)
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
-    val coroutineScope = rememberCoroutineScope() // ← Добавьте эту строку
+    val coroutineScope = rememberCoroutineScope()
     var selectedDestination by remember { mutableStateOf<Destinations>(Destinations.Home) }
 
     val currentBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = currentBackStackEntry?.destination?.route
 
-    // Синхронизация выбранной вкладки с текущим маршрутом
     LaunchedEffect(currentRoute) {
-        when {
-            currentRoute == Destinations.Home.route -> selectedDestination = Destinations.Home
-            currentRoute == Destinations.Theaters.route -> selectedDestination = Destinations.Theaters
-            currentRoute == Destinations.Cinemas.route -> selectedDestination = Destinations.Cinemas
-            currentRoute == Destinations.Cafes.route -> selectedDestination = Destinations.Cafes
-            currentRoute == Destinations.Restaurants.route -> selectedDestination = Destinations.Restaurants
+        when (currentRoute) {
+            Destinations.Home.route -> selectedDestination = Destinations.Home
+            Destinations.Theaters.route -> selectedDestination = Destinations.Theaters
+            Destinations.Cinemas.route -> selectedDestination = Destinations.Cinemas
+            Destinations.Cafes.route -> selectedDestination = Destinations.Cafes
+            Destinations.Restaurants.route -> selectedDestination = Destinations.Restaurants
+            Destinations.Museums.route -> selectedDestination = Destinations.Museums
+            Destinations.Parks.route -> selectedDestination = Destinations.Parks
             else -> { }
         }
     }
@@ -111,10 +112,11 @@ fun MainScreen() {
                     drawerDestinations.forEach { destination ->
                         NavigationDrawerItem(
                             label = { Text(destination.title) },
-                            selected = false,
+                            selected = selectedDestination == destination,
                             onClick = {
+                                selectedDestination = destination
                                 navigationActions.navigateTo(destination)
-                                coroutineScope.launch { drawerState.close() } // ← Исправлено
+                                coroutineScope.launch { drawerState.close() }
                             },
                             icon = {
                                 if (destination.icon != null) {
@@ -130,10 +132,10 @@ fun MainScreen() {
             Scaffold(
                 topBar = {
                     TopAppBar(
-                        title = { Text("Рекомендации по городу") },
+                        title = { Text("Популярные места в Ижевске") },
                         navigationIcon = {
                             IconButton(onClick = {
-                                coroutineScope.launch { drawerState.open() } // ← Исправлено
+                                coroutineScope.launch { drawerState.open() }
                             }) {
                                 Icon(Icons.Default.Menu, contentDescription = "Меню")
                             }
@@ -146,42 +148,97 @@ fun MainScreen() {
                     )
                 },
                 bottomBar = {
-                    Surface(
-                        modifier = Modifier.fillMaxWidth(),
-                        color = MaterialTheme.colorScheme.primaryContainer,
-                        tonalElevation = 8.dp
-                    ) {
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .horizontalScroll(rememberScrollState()),
-                            horizontalArrangement = Arrangement.Start
-                        ) {
-                            bottomNavDestinations.forEach { destination ->
-                                NavigationBarItem(
-                                    selected = selectedDestination == destination,
-                                    onClick = {
-                                        selectedDestination = destination
-                                        navigationActions.navigateTo(destination)
-                                    },
-                                    icon = {
-                                        Icon(
-                                            destination.icon ?: Icons.Default.Menu,
-                                            contentDescription = destination.title
-                                        )
-                                    },
-                                    label = { Text(destination.title) },
-                                    modifier = Modifier.wrapContentWidth()
-                                )
-                            }
+                    ScrollableBottomNavigation(
+                        selectedDestination = selectedDestination,
+                        onDestinationClick = { destination ->
+                            selectedDestination = destination
+                            navigationActions.navigateTo(destination)
                         }
-                    }
+                    )
                 }
             ) { paddingValues ->
                 Box(modifier = Modifier.padding(paddingValues)) {
                     NavGraph(
                         modifier = Modifier.fillMaxSize(),
                         navigationActions = navigationActions
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun ScrollableBottomNavigation(
+    selectedDestination: Destinations,
+    onDestinationClick: (Destinations) -> Unit
+) {
+    val scrollState = rememberScrollState()
+    val coroutineScope = rememberCoroutineScope()
+    val density = LocalDensity.current
+
+    val itemWidth = 85.dp
+
+    LaunchedEffect(selectedDestination) {
+        val selectedIndex = bottomNavDestinations.indexOf(selectedDestination)
+        if (selectedIndex != -1) {
+            val targetScroll = if (selectedIndex > 0) {
+                (selectedIndex - 1) * with(density) { itemWidth.toPx() }
+            } else {
+                0f
+            }
+            coroutineScope.launch {
+                scrollState.animateScrollTo(targetScroll.roundToInt())
+            }
+        }
+    }
+
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(80.dp),
+        color = MaterialTheme.colorScheme.primaryContainer,
+        tonalElevation = 8.dp
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(scrollState)
+                .wrapContentHeight(),
+            horizontalArrangement = Arrangement.Start
+        ) {
+            bottomNavDestinations.forEach { destination ->
+                Column(
+                    modifier = Modifier
+                        .width(itemWidth)
+                        .wrapContentHeight()
+                        .padding(vertical = 8.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center
+                ) {
+                    IconButton(
+                        onClick = { onDestinationClick(destination) },
+                        modifier = Modifier.size(48.dp)
+                    ) {
+                        Icon(
+                            destination.icon ?: Icons.Default.Menu,
+                            contentDescription = destination.title,
+                            modifier = Modifier.size(24.dp),
+                            tint = if (selectedDestination == destination)
+                                MaterialTheme.colorScheme.primary
+                            else
+                                MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    Text(
+                        text = destination.title,
+                        style = MaterialTheme.typography.labelSmall,
+                        color = if (selectedDestination == destination)
+                            MaterialTheme.colorScheme.primary
+                        else
+                            MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        modifier = Modifier.padding(top = 1.dp)
                     )
                 }
             }
