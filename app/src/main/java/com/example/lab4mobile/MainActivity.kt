@@ -24,6 +24,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.platform.LocalDensity
 import kotlin.math.roundToInt
+import androidx.compose.ui.res.stringResource
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -84,10 +85,10 @@ fun MainScreen() {
                             icon = {
                                 Icon(
                                     destination.icon ?: Icons.Default.Menu,
-                                    contentDescription = destination.title
+                                    contentDescription = stringResource(destination.titleResId)
                                 )
                             },
-                            label = { Text(destination.title) }
+                            label = { Text(stringResource(destination.titleResId)) }
                         )
                     }
                 }
@@ -104,14 +105,14 @@ fun MainScreen() {
             drawerContent = {
                 ModalDrawerSheet {
                     Text(
-                        text = "Меню",
+                        text = stringResource(R.string.menu_title),
                         modifier = Modifier.padding(16.dp),
                         style = MaterialTheme.typography.headlineSmall
                     )
                     HorizontalDivider()
                     drawerDestinations.forEach { destination ->
                         NavigationDrawerItem(
-                            label = { Text(destination.title) },
+                            label = { Text(stringResource(destination.titleResId)) },
                             selected = selectedDestination == destination,
                             onClick = {
                                 selectedDestination = destination
@@ -132,12 +133,12 @@ fun MainScreen() {
             Scaffold(
                 topBar = {
                     TopAppBar(
-                        title = { Text("Популярные места в Ижевске") },
+                        title = { Text(stringResource(R.string.app_title)) },
                         navigationIcon = {
                             IconButton(onClick = {
                                 coroutineScope.launch { drawerState.open() }
                             }) {
-                                Icon(Icons.Default.Menu, contentDescription = "Меню")
+                                Icon(Icons.Default.Menu, contentDescription = stringResource(R.string.menu_title))
                             }
                         },
                         colors = TopAppBarDefaults.topAppBarColors(
@@ -222,7 +223,7 @@ fun ScrollableBottomNavigation(
                     ) {
                         Icon(
                             destination.icon ?: Icons.Default.Menu,
-                            contentDescription = destination.title,
+                            contentDescription = stringResource(destination.titleResId),
                             modifier = Modifier.size(24.dp),
                             tint = if (selectedDestination == destination)
                                 MaterialTheme.colorScheme.primary
@@ -231,7 +232,7 @@ fun ScrollableBottomNavigation(
                         )
                     }
                     Text(
-                        text = destination.title,
+                        text = stringResource(destination.titleResId),
                         style = MaterialTheme.typography.labelSmall,
                         color = if (selectedDestination == destination)
                             MaterialTheme.colorScheme.primary

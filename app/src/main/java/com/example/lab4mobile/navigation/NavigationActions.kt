@@ -20,7 +20,7 @@ class NavigationActions(val navController: NavHostController) {
         }
     }
 
-    fun navigateToDetail(recommendationId: String) {
+    fun navigateToDetail(recommendationId: Int) {
         navController.navigate(Destinations.RecommendationDetail.passId(recommendationId))
     }
 

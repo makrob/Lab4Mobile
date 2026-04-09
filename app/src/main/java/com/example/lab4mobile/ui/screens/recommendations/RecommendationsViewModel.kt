@@ -17,13 +17,13 @@ class RecommendationsViewModel : ViewModel() {
     private val _selectedRecommendation = MutableStateFlow<Recommendation?>(null)
     val selectedRecommendation: StateFlow<Recommendation?> = _selectedRecommendation
 
-    fun loadRecommendations(categoryId: String) {
+    fun loadRecommendations(categoryId: Int) {
         viewModelScope.launch {
             _recommendations.value = repository.getRecommendationsByCategory(categoryId)
         }
     }
 
-    fun loadRecommendationById(recommendationId: String) {
+    fun loadRecommendationById(recommendationId: Int) {
         viewModelScope.launch {
             _selectedRecommendation.value = repository.getRecommendationById(recommendationId)
         }

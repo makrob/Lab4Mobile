@@ -12,16 +12,18 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.lab4mobile.navigation.NavigationActions
 import com.example.lab4mobile.ui.components.CategoryHeader
 import com.example.lab4mobile.ui.components.RecommendationCard
+import androidx.compose.ui.res.stringResource
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun RecommendationsListScreen(
     navigationActions: NavigationActions,
-    categoryId: String,
-    categoryName: String,
+    categoryId: Int,
+    categoryNameResId: Int,
     viewModel: RecommendationsViewModel = viewModel()
 ) {
     val recommendations by viewModel.recommendations.collectAsState()
+    val categoryName = stringResource(categoryNameResId)
 
     LaunchedEffect(categoryId) {
         viewModel.loadRecommendations(categoryId)

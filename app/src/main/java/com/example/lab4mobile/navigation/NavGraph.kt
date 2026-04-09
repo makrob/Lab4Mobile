@@ -6,6 +6,7 @@ import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
+import com.example.lab4mobile.R
 import com.example.lab4mobile.ui.screens.about.AboutScreen
 import com.example.lab4mobile.ui.screens.categories.CategoriesScreen
 import com.example.lab4mobile.ui.screens.home.HomeScreen
@@ -29,48 +30,48 @@ fun NavGraph(
         composable(route = Destinations.Theaters.route) {
             CategoriesScreen(
                 navigationActions = navigationActions,
-                categoryId = "theaters",
-                categoryName = "Театры"
+                categoryId = R.string.category_theaters_id,
+                categoryNameResId = R.string.category_theaters_name
             )
         }
 
         composable(route = Destinations.Cinemas.route) {
             CategoriesScreen(
                 navigationActions = navigationActions,
-                categoryId = "cinemas",
-                categoryName = "Кинотеатры"
+                categoryId = R.string.category_cinemas_id,
+                categoryNameResId = R.string.category_cinemas_name
             )
         }
 
         composable(route = Destinations.Cafes.route) {
             CategoriesScreen(
                 navigationActions = navigationActions,
-                categoryId = "cafes",
-                categoryName = "Кафе"
+                categoryId = R.string.category_cafes_id,
+                categoryNameResId = R.string.category_cafes_name
             )
         }
 
         composable(route = Destinations.Restaurants.route) {
             CategoriesScreen(
                 navigationActions = navigationActions,
-                categoryId = "restaurants",
-                categoryName = "Рестораны"
+                categoryId = R.string.category_restaurants_id,
+                categoryNameResId = R.string.category_restaurants_name
             )
         }
 
         composable(route = Destinations.Museums.route) {
             CategoriesScreen(
                 navigationActions = navigationActions,
-                categoryId = "museums",
-                categoryName = "Музеи"
+                categoryId = R.string.category_museums_id,
+                categoryNameResId = R.string.category_museums_name
             )
         }
 
         composable(route = Destinations.Parks.route) {
             CategoriesScreen(
                 navigationActions = navigationActions,
-                categoryId = "parks",
-                categoryName = "Парки"
+                categoryId = R.string.category_parks_id,
+                categoryNameResId = R.string.category_parks_name
             )
         }
 
@@ -85,26 +86,26 @@ fun NavGraph(
         composable(
             route = Destinations.CategoryDetail.route,
             arguments = listOf(
-                navArgument("categoryId") { type = NavType.StringType },
-                navArgument("categoryName") { type = NavType.StringType }
+                navArgument("categoryId") { type = NavType.IntType },
+                navArgument("categoryName") { type = NavType.IntType }
             )
         ) { backStackEntry ->
-            val categoryId = backStackEntry.arguments?.getString("categoryId") ?: "theaters"
-            val categoryName = backStackEntry.arguments?.getString("categoryName") ?: "Категория"
+            val categoryId = backStackEntry.arguments?.getInt("categoryId") ?: R.string.category_theaters_id
+            val categoryNameResId = backStackEntry.arguments?.getInt("categoryName") ?: R.string.category_theaters_name
             CategoriesScreen(
                 navigationActions = navigationActions,
                 categoryId = categoryId,
-                categoryName = categoryName
+                categoryNameResId = categoryNameResId
             )
         }
 
         composable(
             route = Destinations.RecommendationDetail.route,
             arguments = listOf(
-                navArgument("recommendationId") { type = NavType.StringType }
+                navArgument("recommendationId") { type = NavType.IntType }
             )
         ) { backStackEntry ->
-            val recommendationId = backStackEntry.arguments?.getString("recommendationId") ?: ""
+            val recommendationId = backStackEntry.arguments?.getInt("recommendationId") ?: 0
             RecommendationDetailScreen(
                 navigationActions = navigationActions,
                 recommendationId = recommendationId

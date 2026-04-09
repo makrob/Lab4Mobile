@@ -14,7 +14,7 @@ class CategoriesViewModel : ViewModel() {
     private val _recommendations = MutableStateFlow<List<Recommendation>>(emptyList())
     val recommendations: StateFlow<List<Recommendation>> = _recommendations
 
-    fun loadRecommendations(categoryId: String) {
+    fun loadRecommendations(categoryId: Int) {
         viewModelScope.launch {
             _recommendations.value = repository.getRecommendationsByCategory(categoryId)
         }

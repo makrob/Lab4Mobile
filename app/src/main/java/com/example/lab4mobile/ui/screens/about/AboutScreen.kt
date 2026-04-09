@@ -8,13 +8,14 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.lab4mobile.navigation.NavigationActions
 import com.example.lab4mobile.utils.Constants
+import com.example.lab4mobile.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -87,17 +88,17 @@ fun AboutScreen(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "Это приложение поможет вам найти лучшие места в вашем городе: театры, кинотеатры, кафе, рестораны, музеи и парки. Мы собрали только проверенные заведения с высокими оценками посетителей.",
+                        text = stringResource(R.string.app_description),
                         style = MaterialTheme.typography.bodyMedium
                     )
                     Spacer(modifier = Modifier.height(16.dp))
                     Text(
-                        text = "Особенности:",
+                        text = stringResource(R.string.features_title),
                         style = MaterialTheme.typography.titleSmall
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "• Актуальные адреса и часы работы\n• Подробные описания\n• Удобная навигация по категориям",
+                        text = stringResource(R.string.features_list),
                         style = MaterialTheme.typography.bodyMedium
                     )
                 }

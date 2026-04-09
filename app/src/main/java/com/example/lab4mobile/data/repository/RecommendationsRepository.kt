@@ -9,290 +9,266 @@ import com.example.lab4mobile.data.models.Recommendation
 class RecommendationsRepository {
 
     fun getCategories(): List<Category> = listOf(
-        Category("theaters", "Театры", Icons.Default.Theaters, "Лучшие театры города"),
-        Category("cinemas", "Кинотеатры", Icons.Default.Movie, "Современные кинотеатры"),
-        Category("cafes", "Кафе", Icons.Default.Coffee, "Уютные кафе и кофейни"),
-        Category("restaurants", "Рестораны", Icons.Default.Restaurant, "Популярные рестораны"),
-        Category("museums", "Музеи", Icons.Default.Museum, "Интересные музеи"),
-        Category("parks", "Парки", Icons.Default.Park, "Красивые парки и зоны отдыха")
+        Category(R.string.category_theaters_id, R.string.category_theaters_name, Icons.Default.Theaters, R.string.category_theaters_desc),
+        Category(R.string.category_cinemas_id, R.string.category_cinemas_name, Icons.Default.Movie, R.string.category_cinemas_desc),
+        Category(R.string.category_cafes_id, R.string.category_cafes_name, Icons.Default.Coffee, R.string.category_cafes_desc),
+        Category(R.string.category_restaurants_id, R.string.category_restaurants_name, Icons.Default.Restaurant, R.string.category_restaurants_desc),
+        Category(R.string.category_museums_id, R.string.category_museums_name, Icons.Default.Museum, R.string.category_museums_desc),
+        Category(R.string.category_parks_id, R.string.category_parks_name, Icons.Default.Park, R.string.category_parks_desc)
     )
 
     fun getRecommendations(): List<Recommendation> {
         val listOf = listOf(
 
             Recommendation(
-                id = "theater_1",
-                name = "Драматический театр",
-                description = "Основанный на родине великого композитора Чайковского, театр развивает и продолжает лучшие традиции русского искусства. Высокохудожественный репертуар, профессиональная стабильная труппа, в составе которой много крупных мастеров сцены,  оригинальная  режиссура, жанровое разнообразие постановок - все это делает театр привлекательным и интересным для  самых широких слоев  публики.",
-                shortDescription = "Государственный русский драматический театр Удмуртии",
-                address = "г. Ижевск, ул. Максима Горького, 71",
-                workingHours = "Касса работает ежедневно с 9.00 до 20.00. \nОбед с 14.00 до 14.30",
+                id = R.string.theater_1_id,
+                name = R.string.theater_1_name,
+                description = R.string.theater_1_description,
+                shortDescription = R.string.theater_1_short_description,
+                address = R.string.theater_1_address,
+                workingHours = R.string.theater_1_working_hours,
                 imageResId = R.drawable.theater_1,
                 icon = Icons.Default.Theaters,
-                categoryId = "theaters",
-                categoryName = "Театры"
+                categoryId = R.string.category_theaters_id,
+                categoryName = R.string.category_theaters_name
             ),
             Recommendation(
-                id = "theater_2",
-                name = "Театр оперы и балета",
-                description = "Сейчас в театре интересный репертуар, сильная в творческом отношении труппа. Она укомплектована выпускниками Московской, Казанской, Уральской, Нижегородской, Новосибирской консерваторий, Институтов искусств Уфы и Ростова на Дону; Академии русского балета им.А.Я. Вагановой (Санкт-Петербург), Пермского, Саратовского, Казанского, Уфимского хореографических училищ, Республиканского музыкального колледжа.",
-                shortDescription = "Государственный театр оперы и балета Удмуртской Республики им. П.И. Чайковского",
-                address = "г. Ижевск, ул. Пушкинская, 221",
-                workingHours = "Ежедневно с 10:00 до 19:00. \nКасса работает до начала спектакля",
+                id = R.string.theater_2_id,
+                name = R.string.theater_2_name,
+                description = R.string.theater_2_description,
+                shortDescription = R.string.theater_2_short_description,
+                address = R.string.theater_2_address,
+                workingHours = R.string.theater_2_working_hours,
                 imageResId = R.drawable.theater_2,
                 icon = Icons.Default.Theaters,
-                categoryId = "theaters",
-                categoryName = "Театры"
+                categoryId = R.string.category_theaters_id,
+                categoryName = R.string.category_theaters_name
             ),
             Recommendation(
-                id = "theater_3",
-                name = "Национальный театр",
-                description = "Национальный театр Удмуртской Республики — это уникальный репертуар, состоящий из спектаклей разных жанров и для разного возраста в традиционном классическом изложении и современном жанровом и стилистическом воплощении.",
-                shortDescription = "Государственный национальный театр Удмуртской Республики",
-                address = "г. Ижевск, ул. М. Горького, 73",
-                workingHours = "Касса работает: с 09.00 ч. до 19.00 ч. (без выходных).\n" +
-                        "В летнее время: \n" +
-                        "Пн-Пт - с 12.00 ч. до 19.00 ч.\n" +
-                        "Сб - с 12.00 ч. до 16.00 ч.\n" +
-                        "Вс - Выходной",
+                id = R.string.theater_3_id,
+                name = R.string.theater_3_name,
+                description = R.string.theater_3_description,
+                shortDescription = R.string.theater_3_short_description,
+                address = R.string.theater_3_address,
+                workingHours = R.string.theater_3_working_hours,
                 imageResId = R.drawable.theater_3,
                 icon = Icons.Default.Theaters,
-                categoryId = "theaters",
-                categoryName = "Театры"
+                categoryId = R.string.category_theaters_id,
+                categoryName = R.string.category_theaters_name
             ),
             Recommendation(
-                id = "theater_4",
-                name = "Театр кукол",
-                description = "С начала деятельности театра было поставлено 270 спектаклей и создано более 2 тысяч кукол. Репертуар театра насчитывает более 30 спектаклей по пьесам русских и зарубежных авторов классической и современной драматургии на русском и удмуртском языках. В репертуар входят в основном постановки для детей, но есть и спектакли для взрослой аудитории.",
-                shortDescription = "Государственный театр кукол Удмуртской Республики",
-                address = "г. Ижевск, ул. Ломоносова, 9",
-                workingHours = "Ежедневно с 09:00 до 19:00.",
+                id = R.string.theater_4_id,
+                name = R.string.theater_4_name,
+                description = R.string.theater_4_description,
+                shortDescription = R.string.theater_4_short_description,
+                address = R.string.theater_4_address,
+                workingHours = R.string.theater_4_working_hours,
                 imageResId = R.drawable.theater_4,
                 icon = Icons.Default.Theaters,
-                categoryId = "theaters",
-                categoryName = "Театры"
+                categoryId = R.string.category_theaters_id,
+                categoryName = R.string.category_theaters_name
             ),
             Recommendation(
-                id = "cinema_1",
-                name = "Империя грез",
-                description = "Новый кинотеатр «Империя Грёз» расположен в самом центре г. Ижевска, имеет удобную транспортную и пешеходную доступность. Комфортные кинозалы оснащены настоящими «ПАРЯЩИМИ СЕРЕБРЯНЫМИ ЭКРАНАМИ». За счёт заполнения изображением всей поверхности экрана, картинка будто парит в воздухе!",
-                shortDescription = "Империя грез в ТРЦ Сигма",
-                address = "Ижевск, ул. Широкий переулок, 53 (ТРЦ Сигма)",
-                workingHours = "Ежедневно с 09:00 - 02:00. \nВремя завершения работы ориентировочное, определяется окончанием последнего сеанса",
+                id = R.string.cinema_1_id,
+                name = R.string.cinema_1_name,
+                description = R.string.cinema_1_description,
+                shortDescription = R.string.cinema_1_short_description,
+                address = R.string.cinema_1_address,
+                workingHours = R.string.cinema_1_working_hours,
                 imageResId = R.drawable.cinema_1,
-                icon = Icons.Default.Movie,
-                categoryId = "cinemas",
-                categoryName = "Кинотеатры"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_cinemas_id,
+                categoryName = R.string.category_cinemas_name
             ),
             Recommendation(
-                id = "cinema_2",
-                name = "Россия",
-                description = "Сегодня киноцентр «Россия» – народный кинотеатр, оснащенный современным цифровым кинопроекционным оборудованием американской компании «Christie» и звуковым оборудованием «Dolby Digital».\nКиноцентр «Россия» – это семейный кинотеатр, сюда всегда можно прийти всей семьей и никто не останется равнодушным.",
-                shortDescription = "Киноцентр «Россия»",
-                address = "г. Ижевск, ул. Карла Маркса, 242",
-                workingHours = "Ежедневно с 09:00 - 02:00. \nВремя завершения работы ориентировочное, определяется окончанием последнего сеанса",
+                id = R.string.cinema_2_id,
+                name = R.string.cinema_2_name,
+                description = R.string.cinema_2_description,
+                shortDescription = R.string.cinema_2_short_description,
+                address = R.string.cinema_2_address,
+                workingHours = R.string.cinema_2_working_hours,
                 imageResId = R.drawable.cinema_2,
-                icon = Icons.Default.Movie,
-                categoryId = "cinemas",
-                categoryName = "Кинотеатры"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_cinemas_id,
+                categoryName = R.string.category_cinemas_name
             ),
             Recommendation(
-                id = "cinema_3",
-                name = "Киномакс",
-                description = "Премиальный кинотеатр с VIP-залами и рестораном.",
-                shortDescription = "Киномакс-Ижевск в ТРЦ «Талисман»",
-                address = "г. Ижевск, ул. Холмогорова, д. 11 (ТРЦ «Талисман», 3 этаж)",
-                workingHours = "Ежедневно с 09:00 - 02:00. \nВремя завершения работы ориентировочное, определяется окончанием последнего сеанса",
+                id = R.string.cinema_3_id,
+                name = R.string.cinema_3_name,
+                description = R.string.cinema_3_description,
+                shortDescription = R.string.cinema_3_short_description,
+                address = R.string.cinema_3_address,
+                workingHours = R.string.cinema_3_working_hours,
                 imageResId = R.drawable.cinema_3,
-                icon = Icons.Default.Movie,
-                categoryId = "cinemas",
-                categoryName = "Кинотеатры"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_cinemas_id,
+                categoryName = R.string.category_cinemas_name
             ),
             Recommendation(
-                id = "cafe_1",
-                name = "Чашка",
-                description = "Кафе \"Чашка\" – идеальное место для романтического свидания, завтрака в выходной всей семьей, делового обеда, а также для тех, кто хочет ненадолго отвлечься от суеты современного мира, полистать бумажные страницы книги или просто посмотреть в окно и поразмышлять за чашкой хорошего кофе.",
-                shortDescription = "Литературное кафе",
-                address = "г. Ижевск, ул. Лихвинцева, 46",
-                workingHours = "Пн — Пт: 09:00–22:00\n" +
-                        "Сб — Вс: 10:00–22:00",
+                id = R.string.cafe_1_id,
+                name = R.string.cafe_1_name,
+                description = R.string.cafe_1_description,
+                shortDescription = R.string.cafe_1_short_description,
+                address = R.string.cafe_1_address,
+                workingHours = R.string.cafe_1_working_hours,
                 imageResId = R.drawable.cafe_1,
-                icon = Icons.Default.Coffee,
-                categoryId = "cafes",
-                categoryName = "Кафе"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_cafes_id,
+                categoryName = R.string.category_cafes_name
             ),
             Recommendation(
-                id = "cafe_2",
-                name = "Кофе Семь",
-                description = "Кофе Семь – это самая первая кофейня Ижевска. С 2003 года, как только убрали строительные леса, она притягивает к себе неподражаемой атмосферой и ароматом кофейных зерен. Поэтому здесь, независимо от времени года и погоды за окном, всегда уютно и тепло.",
-                shortDescription = "Первая городская кофейня",
-                address = "г. Ижевск, ул. Красная, 133",
-                workingHours = "Пн — Пт: 07:30–22:00\n" +
-                        "Сб — Вс: 08:30–22:00",
+                id = R.string.cafe_2_id,
+                name = R.string.cafe_2_name,
+                description = R.string.cafe_2_description,
+                shortDescription = R.string.cafe_2_short_description,
+                address = R.string.cafe_2_address,
+                workingHours = R.string.cafe_2_working_hours,
                 imageResId = R.drawable.cafe_2,
-                icon = Icons.Default.Coffee,
-                categoryId = "cafes",
-                categoryName = "Кафе"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_cafes_id,
+                categoryName = R.string.category_cafes_name
             ),
             Recommendation(
-                id = "cafe_3",
-                name = "Турист",
-                description = "Семья - самое главное в жизни человека. Поэтому создание вкусной уютной атмосферы для семейных встреч и развлечений является миссией нашего кафе.",
-                shortDescription = "Семейное кафе",
-                address = "г. Ижевск, ул. Коммунаров, 291",
-                workingHours = "Ежедневно с 09:00 до 19:00",
+                id = R.string.cafe_3_id,
+                name = R.string.cafe_3_name,
+                description = R.string.cafe_3_description,
+                shortDescription = R.string.cafe_3_short_description,
+                address = R.string.cafe_3_address,
+                workingHours = R.string.cafe_3_working_hours,
                 imageResId = R.drawable.cafe_3,
-                icon = Icons.Default.Coffee,
-                categoryId = "cafes",
-                categoryName = "Кафе"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_cafes_id,
+                categoryName = R.string.category_cafes_name
             ),
             Recommendation(
-                id = "cafe_4",
-                name = "Горячий пельмень",
-                description = "Кафе «Горячий пельмень» — авторские пельмени ручной лепки из сердца Удмуртии. 19 видов блюд от классических пельменей и вареников до уникальных пельняней, а также супы и салаты",
-                shortDescription = "Кафе-пельменная",
-                address = "г. Ижевск, ул. Карла Маркса, 244",
-                workingHours = "Ежедневно с 11:00 до 21:00",
+                id = R.string.cafe_4_id,
+                name = R.string.cafe_4_name,
+                description = R.string.cafe_4_description,
+                shortDescription = R.string.cafe_4_short_description,
+                address = R.string.cafe_4_address,
+                workingHours = R.string.cafe_4_working_hours,
                 imageResId = R.drawable.cafe_4,
-                icon = Icons.Default.Coffee,
-                categoryId = "cafes",
-                categoryName = "Кафе"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_cafes_id,
+                categoryName = R.string.category_cafes_name
             ),
             Recommendation(
-                id = "rest_1",
-                name = "Каре",
-                description = "Современный городской ресторан, завоевавший доверие и предпочтение своих гостей качеством кухни и обслуживания. Многие продукты эксклюзивно доставляются на кухню от фермерских хозяйств. Открытая кухня позволяет посетителям наблюдать за процессом приготовления.",
-                shortDescription = "Легендарный ресторан в Ижевске",
-                address = "г. Ижевск, ул. Красногеройская, 14",
-                workingHours = "Пн — Чт: 12.00-23.00\n" +
-                        "Пт: 12:00-04:00\n" +
-                        "Сб: 11:00-02:00\n" +
-                        "Вс: 11:00-23:00",
+                id = R.string.rest_1_id,
+                name = R.string.rest_1_name,
+                description = R.string.rest_1_description,
+                shortDescription = R.string.rest_1_short_description,
+                address = R.string.rest_1_address,
+                workingHours = R.string.rest_1_working_hours,
                 imageResId = R.drawable.rest_1,
-                icon = Icons.Default.Restaurant,
-                categoryId = "restaurants",
-                categoryName = "Рестораны"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_restaurants_id,
+                categoryName = R.string.category_restaurants_name
             ),
             Recommendation(
-                id = "rest_2",
-                name = "Brauplatz",
-                description = "Немецкая кухня в нашем ресторане особенно разнообразна и вкусна. На Ваш выбор традиционная Баварская кухня - швайнсхаксе и егершницель, традиционные колбаски из Германии - баварские, карривурст, кезекрайнер. А на десерт шеф-повар рекомендует полакомиться апфельштруделем.",
-                shortDescription = "Ресторан и пивоварня немецкой кухни",
-                address = "г. Ижевск, ул. Бородина, 25 (вход со стороны Центральной площади)",
-                workingHours = "Пн  —  Чт: 17:00 — 00:00\n" +
-                        "Пт: 17:00 — 02:00\n" +
-                        "Cб: 12:00 — 01:00\n" +
-                        "Вс: 16:00 — 00:00",
+                id = R.string.rest_2_id,
+                name = R.string.rest_2_name,
+                description = R.string.rest_2_description,
+                shortDescription = R.string.rest_2_short_description,
+                address = R.string.rest_2_address,
+                workingHours = R.string.rest_2_working_hours,
                 imageResId = R.drawable.rest_2,
-                icon = Icons.Default.Restaurant,
-                categoryId = "restaurants",
-                categoryName = "Рестораны"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_restaurants_id,
+                categoryName = R.string.category_restaurants_name
             ),
             Recommendation(
-                id = "rest_3",
-                name = "Panorama",
-                description = "PANORAMA — это ресторан на набережной Ижевского пруда. Проведите время со вкусом и с удовольствием, наслаждаясь авторской кухней, шикарными видами в одном из самых живописных мест города Ижевска.\nРесторан расположен в четырехзвездочном отеле, а это значит, что мы знаем все о стандартах высококлассного сервиса.",
-                shortDescription = "Ресторанно-гостиничный комплекс",
-                address = "г. Ижевск, Милиционная улица, 5",
-                workingHours = "Пн — Чт: 06:30 — 23:00\n" +
-                        "Пт: 06:30 — 00:00\n" +
-                        "Cб: 08:00 — 00:00\n" +
-                        "Вс: 08:00 — 23:00",
+                id = R.string.rest_3_id,
+                name = R.string.rest_3_name,
+                description = R.string.rest_3_description,
+                shortDescription = R.string.rest_3_short_description,
+                address = R.string.rest_3_address,
+                workingHours = R.string.rest_3_working_hours,
                 imageResId = R.drawable.rest_3,
-                icon = Icons.Default.Restaurant,
-                categoryId = "restaurants",
-                categoryName = "Рестораны"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_restaurants_id,
+                categoryName = R.string.category_restaurants_name
             ),
             Recommendation(
-                id = "museum_1",
-                name = "Музей оружия им. М. Т. Калашникова",
-                description = "Основная экспозиция музея представляет отечественную историю, ретроспективу производства и новые разработки стрелкового оружия.\n" +
-                        "Ежегодно музей принимает более 230 тысяч посетителей. Это дети и взрослые, жители Удмуртии, России, ближнего и дальнего зарубежья, участники крупных международных соревнований, иностранные гости столицы Удмуртской Республики.",
-                shortDescription = "Музейно-выставочный комплекс стрелкового оружия имени М. Т. Калашникова",
-                address = "г. Ижевск, ул. Бородина, 19",
-                workingHours = "Вт — Ср: 11:00 — 19:00\n" +
-                        "Чт: 11:00 — 21:00\n" +
-                        "Пт — Вс: 11:00–19:00\n" +
-                        "Санитарный день: первый четверг месяца",
+                id = R.string.museum_1_id,
+                name = R.string.museum_1_name,
+                description = R.string.museum_1_description,
+                shortDescription = R.string.museum_1_short_description,
+                address = R.string.museum_1_address,
+                workingHours = R.string.museum_1_working_hours,
                 imageResId = R.drawable.museum_1,
-                icon = Icons.Default.Museum,
-                categoryId = "museums",
-                categoryName = "Музеи"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_museums_id,
+                categoryName = R.string.category_museums_name
             ),
             Recommendation(
-                id = "museum_2",
-                name = "Национальный музей Удмуртской Республики",
-                description = "Все о природе, истории, культуре Удмуртии за 10 тысяч лет в экспозиции, выставках, коллекциях и мероприятиях музея.\nМузей располагается в здании Арсенала Ижевского оружейного завода, памятнике промышленной архитектуры XIX века. Музей носит имя Кузебая Герда — удмуртского поэта, драматурга, просветителя, политического деятеля.",
-                shortDescription = "Национальный музей Удмуртской Республики имени Кузебая Герда",
-                address = "г. Ижевск, ул. Коммунаров, 287",
-                workingHours = "Вт — Ср: 10:00 — 18:00\n" +
-                        "Чт: 13:00 — 21:00\n" +
-                        "Пт — Вс: 10:00 — 18:00",
+                id = R.string.museum_2_id,
+                name = R.string.museum_2_name,
+                description = R.string.museum_2_description,
+                shortDescription = R.string.museum_2_short_description,
+                address = R.string.museum_2_address,
+                workingHours = R.string.museum_2_working_hours,
                 imageResId = R.drawable.museum_2,
-                icon = Icons.Default.Museum,
-                categoryId = "museums",
-                categoryName = "Музеи"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_museums_id,
+                categoryName = R.string.category_museums_name
             ),
             Recommendation(
-                id = "museum_3",
-                name = "Центр истории спорта г. Ижевска",
-                description = "В музее  функционируют 3 выставочных зала, в которых представлены более 3 тысяч предметов: фотографии, медали, кубки, спортивные снаряды, техника и многое другое. Все экспонаты оформлены в тематические экспозиции и отдельные витрины, посвященные различным видам спорта, известным спортсменам и традиционным Ижевским турнирам.",
-                shortDescription = "МБУ «Центр истории спорта г. Ижевска",
-                address = "г. Ижевск, ул. Удмуртская, 267 к2",
-                workingHours = "Пн — Чт: 08:30 — 17:30\n" +
-                        "Пт: 08:30 — 16:30\n" +
-                        "Сб — Вс: Выходной\n" +
-                        "Перерыв: 12:00 — 12:48",
+                id = R.string.museum_3_id,
+                name = R.string.museum_3_name,
+                description = R.string.museum_3_description,
+                shortDescription = R.string.museum_3_short_description,
+                address = R.string.museum_3_address,
+                workingHours = R.string.museum_3_working_hours,
                 imageResId = R.drawable.museum_3,
-                icon = Icons.Default.Museum,
-                categoryId = "museums",
-                categoryName = "Музеи"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_museums_id,
+                categoryName = R.string.category_museums_name
             ),
             Recommendation(
-                id = "park_1",
-                name = "Парк Горького",
-                description = "Парк Горького – это известный и любимый несколькими поколениями горожан центр отдыха для всей семьи в самом сердце Ижевска. Здесь собираются жители всех возрастов, чтобы получить заряд эмоций на любимых аттракционах, посетить праздничные события и фестивали.",
-                shortDescription = "Летний сад им. М. Горького",
-                address = "г. Ижевск, ул. Милиционная улица, 4",
-                workingHours = "Ежедневно с 10:00 до 22:00",
+                id = R.string.park_1_id,
+                name = R.string.park_1_name,
+                description = R.string.park_1_description,
+                shortDescription = R.string.park_1_short_description,
+                address = R.string.park_1_address,
+                workingHours = R.string.park_1_working_hours,
                 imageResId = R.drawable.park_1,
-                icon = Icons.Default.Park,
-                categoryId = "parks",
-                categoryName = "Парки"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_parks_id,
+                categoryName = R.string.category_parks_name
             ),
             Recommendation(
-                id = "park_2",
-                name = "Парк Кирова",
-                description = "Парк Кирова – это самая большая в Ижевске лесопарковая территория, где горожане занимаются спортом, гуляют и посещают познавательные экскурсии. Зимой здесь самый большой каток в Удмуртии площадью 4,5 тыс. кв м. На территории парка находятся станции проката спортивного инвентаря, развлекательные локации для всей семьи, фудкорт, в лесной зоне - круглый год маршруты для скандинавской ходьбы, зимой - лыжные трассы.",
-                shortDescription = "Парк культуры и отдыха им. С.М. Кирова",
-                address = "г. Ижевск, ул. Кирова, 8а",
-                workingHours = "Ежедневно с 10:00 до 22:00",
+                id = R.string.park_2_id,
+                name = R.string.park_2_name,
+                description = R.string.park_2_description,
+                shortDescription = R.string.park_2_short_description,
+                address = R.string.park_2_address,
+                workingHours = R.string.park_2_working_hours,
                 imageResId = R.drawable.park_2,
-                icon = Icons.Default.Park,
-                categoryId = "parks",
-                categoryName = "Парки"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_parks_id,
+                categoryName = R.string.category_parks_name
             ),
             Recommendation(
-                id = "park_3",
-                name = "Парк Космонавтов",
-                description = "Парк Космонавтов расположен в Ижевске, рядом с кинотеатром \"Ударник\". Вместе они образуют культурный центр «Русский Дом». Территория парковой зоны небольшая, разделена несколькими аллеями. Между высокорослыми деревьями разбиты клумбы и цветники. Парк аттракционов работает в основном в летнее время, примерно с середины апреля - до конца сентября.",
-                shortDescription = "Парк аттракционов",
-                address = "г. Ижевск, Индустриальный район, м-н Буммаш",
-                workingHours = "Ежедневно с 10:00 до 22:00",
+                id = R.string.park_3_id,
+                name = R.string.park_3_name,
+                description = R.string.park_3_description,
+                shortDescription = R.string.park_3_short_description,
+                address = R.string.park_3_address,
+                workingHours = R.string.park_3_working_hours,
                 imageResId = R.drawable.park_3,
-                icon = Icons.Default.Park,
-                categoryId = "parks",
-                categoryName = "Парки"
+                icon = Icons.Default.Theaters,
+                categoryId = R.string.category_parks_id,
+                categoryName = R.string.category_parks_name
             )
         )
         return listOf
     }
 
-    fun getRecommendationsByCategory(categoryId: String): List<Recommendation> {
+    fun getRecommendationsByCategory(categoryId: Int): List<Recommendation> {
         return getRecommendations().filter { it.categoryId == categoryId }
     }
 
-    fun getRecommendationById(id: String): Recommendation? {
+    fun getRecommendationById(id: Int): Recommendation? {
         return getRecommendations().find { it.id == id }
     }
 }

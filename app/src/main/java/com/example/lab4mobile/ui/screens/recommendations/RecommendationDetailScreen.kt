@@ -12,9 +12,11 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.lab4mobile.R
 import com.example.lab4mobile.navigation.NavigationActions
 import com.example.lab4mobile.ui.components.InfoRow
 
@@ -22,22 +24,29 @@ import com.example.lab4mobile.ui.components.InfoRow
 @Composable
 fun RecommendationDetailScreen(
     navigationActions: NavigationActions,
-    recommendationId: String,
+    recommendationId: Int,  // ← String → Int
     viewModel: RecommendationsViewModel = viewModel()
 ) {
     val recommendation by viewModel.selectedRecommendation.collectAsState()
 
     LaunchedEffect(recommendationId) {
-        viewModel.loadRecommendationById(recommendationId)
+        viewModel.loadRecommendationById(recommendationId)  // ← передаем Int
     }
 
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(recommendation?.name ?: "Детали") },
+                title = {
+                    Text(
+                        text = if (recommendation != null)
+                            stringResource(recommendation!!.name)
+                        else
+                            stringResource(R.string.detail_title)
+                    )
+                },
                 navigationIcon = {
                     IconButton(onClick = { navigationActions.navigateBack() }) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад")
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.back))
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
@@ -66,7 +75,7 @@ fun RecommendationDetailScreen(
                     .padding(16.dp)
             ) {
                 Text(
-                    text = recommendation!!.name,
+                    text = stringResource(recommendation!!.name),
                     style = MaterialTheme.typography.headlineMedium,
                     color = MaterialTheme.colorScheme.primary
                 )
@@ -82,7 +91,7 @@ fun RecommendationDetailScreen(
                 ) {
                     Image(
                         painter = painterResource(id = recommendation!!.imageResId),
-                        contentDescription = recommendation!!.name,
+                        contentDescription = stringResource(recommendation!!.name),
                         modifier = Modifier.fillMaxSize(),
                         contentScale = ContentScale.Crop
                     )
@@ -91,20 +100,20 @@ fun RecommendationDetailScreen(
                 Spacer(modifier = Modifier.height(16.dp))
 
                 InfoRow(
-                    label = "Категория",
-                    value = recommendation!!.categoryName,
+                    label = stringResource(R.string.category_label),
+                    value = stringResource(recommendation!!.categoryName),
                     icon = Icons.Default.Category
                 )
 
                 InfoRow(
-                    label = "Адрес",
-                    value = recommendation!!.address,
+                    label = stringResource(R.string.address_label),
+                    value = stringResource(recommendation!!.address),
                     icon = Icons.Default.LocationOn
                 )
 
                 InfoRow(
-                    label = "Часы работы",
-                    value = recommendation!!.workingHours,
+                    label = stringResource(R.string.working_hours_label),
+                    value = stringResource(recommendation!!.workingHours),
                     icon = Icons.Default.Schedule
                 )
 
@@ -120,13 +129,13 @@ fun RecommendationDetailScreen(
                         modifier = Modifier.padding(16.dp)
                     ) {
                         Text(
-                            text = "Описание",
+                            text = stringResource(R.string.description_label),
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.primary
                         )
                         Spacer(modifier = Modifier.height(8.dp))
                         Text(
-                            text = recommendation!!.description,
+                            text = stringResource(recommendation!!.description),
                             style = MaterialTheme.typography.bodyLarge
                         )
                     }

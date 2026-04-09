@@ -12,6 +12,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.lab4mobile.data.models.Recommendation
+import androidx.compose.ui.platform.LocalContext
 
 @Composable
 fun RecommendationCard(
@@ -19,6 +20,8 @@ fun RecommendationCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val context = LocalContext.current
+
     Card(
         modifier = modifier
             .fillMaxWidth()
@@ -46,14 +49,14 @@ fun RecommendationCard(
                 modifier = Modifier.weight(1f)
             ) {
                 Text(
-                    text = recommendation.name,
+                    text = context.getString(recommendation.name),
                     fontSize = 18.sp,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.onSurface
                 )
 
                 Text(
-                    text = recommendation.shortDescription,
+                    text = context.getString(recommendation.shortDescription),
                     fontSize = 14.sp,
                     color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f),
                     maxLines = 2
