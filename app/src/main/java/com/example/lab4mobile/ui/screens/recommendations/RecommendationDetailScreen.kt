@@ -24,13 +24,13 @@ import com.example.lab4mobile.ui.components.InfoRow
 @Composable
 fun RecommendationDetailScreen(
     navigationActions: NavigationActions,
-    recommendationId: Int,  // ← String → Int
+    recommendationId: Int,
     viewModel: RecommendationsViewModel = viewModel()
 ) {
     val recommendation by viewModel.selectedRecommendation.collectAsState()
 
     LaunchedEffect(recommendationId) {
-        viewModel.loadRecommendationById(recommendationId)  // ← передаем Int
+        viewModel.loadRecommendationById(recommendationId)
     }
 
     Scaffold(
