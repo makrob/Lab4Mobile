@@ -1,0 +1,253 @@
+<resources>
+    <string name="app_name">Lab4Mobile</string>
+    <!-- Театр 1 -->
+    <string name="theater_1_id">theater_1</string>
+    <string name="theater_1_name">Драматический театр</string>
+    <string name="theater_1_description">Основанный на родине великого композитора Чайковского, театр развивает и продолжает лучшие традиции русского искусства. Высокохудожественный репертуар, профессиональная стабильная труппа, в составе которой много крупных мастеров сцены, оригинальная режиссура, жанровое разнообразие постановок - все это делает театр привлекательным и интересным для самых широких слоев публики.</string>
+    <string name="theater_1_short_description">Государственный русский драматический театр Удмуртии</string>
+    <string name="theater_1_address">г. Ижевск, ул. Максима Горького, 71</string>
+    <string name="theater_1_working_hours">Касса работает ежедневно с 9.00 до 20.00. \nОбед с 14.00 до 14.30</string>
+    <string name="theater_1_category_id">theaters</string>
+
+    <!-- Театр 2 -->
+    <string name="theater_2_id">theater_2</string>
+    <string name="theater_2_name">Театр оперы и балета</string>
+    <string name="theater_2_description">Сейчас в театре интересный репертуар, сильная в творческом отношении труппа. Она укомплектована выпускниками Московской, Казанской, Уральской, Нижегородской, Новосибирской консерваторий, Институтов искусств Уфы и Ростова на Дону; Академии русского балета им.А.Я. Вагановой (Санкт-Петербург), Пермского, Саратовского, Казанского, Уфимского хореографических училищ, Республиканского музыкального колледжа.</string>
+    <string name="theater_2_short_description">Государственный театр оперы и балета Удмуртской Республики им. П.И. Чайковского</string>
+    <string name="theater_2_address">г. Ижевск, ул. Пушкинская, 221</string>
+    <string name="theater_2_working_hours">Ежедневно с 10:00 до 19:00. \nКасса работает до начала спектакля</string>
+    <string name="theater_2_category_id">theaters</string>
+    <string name="theater_2_category_name">Театры</string>
+
+    <!-- Театр 3 -->
+    <string name="theater_3_id">theater_3</string>
+    <string name="theater_3_name">Национальный театр</string>
+    <string name="theater_3_description">Национальный театр Удмуртской Республики — это уникальный репертуар, состоящий из спектаклей разных жанров и для разного возраста в традиционном классическом изложении и современном жанровом и стилистическом воплощении.</string>
+    <string name="theater_3_short_description">Государственный национальный театр Удмуртской Республики</string>
+    <string name="theater_3_address">г. Ижевск, ул. М. Горького, 73</string>
+    <string name="theater_3_working_hours">Касса работает: с 09.00 ч. до 19.00 ч. (без выходных).\nВ летнее время: \nПн-Пт - с 12.00 ч. до 19.00 ч.\nСб - с 12.00 ч. до 16.00 ч.\nВс - Выходной</string>
+    <string name="theater_3_category_id">theaters</string>
+    <string name="theater_3_category_name">Театры</string>
+
+    <!-- Театр 4 -->
+    <string name="theater_4_id">theater_4</string>
+    <string name="theater_4_name">Театр кукол</string>
+    <string name="theater_4_description">С начала деятельности театра было поставлено 270 спектаклей и создано более 2 тысяч кукол. Репертуар театра насчитывает более 30 спектаклей по пьесам русских и зарубежных авторов классической и современной драматургии на русском и удмуртском языках. В репертуар входят в основном постановки для детей, но есть и спектакли для взрослой аудитории.</string>
+    <string name="theater_4_short_description">Государственный театр кукол Удмуртской Республики</string>
+    <string name="theater_4_address">г. Ижевск, ул. Ломоносова, 9</string>
+    <string name="theater_4_working_hours">Ежедневно с 09:00 до 19:00.</string>
+    <string name="theater_4_category_id">theaters</string>
+    <string name="theater_4_category_name">Театры</string>
+
+    <!-- Кинотеатр 1 -->
+    <string name="cinema_1_id">cinema_1</string>
+    <string name="cinema_1_name">Империя грез</string>
+    <string name="cinema_1_description">Новый кинотеатр «Империя Грёз» расположен в самом центре г. Ижевска, имеет удобную транспортную и пешеходную доступность. Комфортные кинозалы оснащены настоящими «ПАРЯЩИМИ СЕРЕБРЯНЫМИ ЭКРАНАМИ». За счёт заполнения изображением всей поверхности экрана, картинка будто парит в воздухе!</string>
+    <string name="cinema_1_short_description">Империя грез в ТРЦ Сигма</string>
+    <string name="cinema_1_address">Ижевск, ул. Широкий переулок, 53 (ТРЦ Сигма)</string>
+    <string name="cinema_1_working_hours">Ежедневно с 09:00 - 02:00. \nВремя завершения работы ориентировочное, определяется окончанием последнего сеанса</string>
+    <string name="cinema_1_category_id">cinemas</string>
+    <string name="cinema_1_category_name">Кинотеатры</string>
+
+    <!-- Кинотеатр 2 -->
+    <string name="cinema_2_id">cinema_2</string>
+    <string name="cinema_2_name">Россия</string>
+    <string name="cinema_2_description">Сегодня киноцентр «Россия» – народный кинотеатр, оснащенный современным цифровым кинопроекционным оборудованием американской компании «Christie» и звуковым оборудованием «Dolby Digital».\nКиноцентр «Россия» – это семейный кинотеатр, сюда всегда можно прийти всей семьей и никто не останется равнодушным.</string>
+    <string name="cinema_2_short_description">Киноцентр «Россия»</string>
+    <string name="cinema_2_address">г. Ижевск, ул. Карла Маркса, 242</string>
+    <string name="cinema_2_working_hours">Ежедневно с 09:00 - 02:00. \nВремя завершения работы ориентировочное, определяется окончанием последнего сеанса</string>
+    <string name="cinema_2_category_id">cinemas</string>
+    <string name="cinema_2_category_name">Кинотеатры</string>
+
+    <!-- Кинотеатр 3 -->
+    <string name="cinema_3_id">cinema_3</string>
+    <string name="cinema_3_name">Киномакс</string>
+    <string name="cinema_3_description">Премиальный кинотеатр с VIP-залами и рестораном.</string>
+    <string name="cinema_3_short_description">Киномакс-Ижевск в ТРЦ «Талисман»</string>
+    <string name="cinema_3_address">г. Ижевск, ул. Холмогорова, д. 11 (ТРЦ «Талисман», 3 этаж)</string>
+    <string name="cinema_3_working_hours">Ежедневно с 09:00 - 02:00. \nВремя завершения работы ориентировочное, определяется окончанием последнего сеанса</string>
+    <string name="cinema_3_category_id">cinemas</string>
+    <string name="cinema_3_category_name">Кинотеатры</string>
+
+    <!-- Кафе 1 -->
+    <string name="cafe_1_id">cafe_1</string>
+    <string name="cafe_1_name">Чашка</string>
+    <string name="cafe_1_description">Кафе \"Чашка\" – идеальное место для романтического свидания, завтрака в выходной всей семьей, делового обеда, а также для тех, кто хочет ненадолго отвлечься от суеты современного мира, полистать бумажные страницы книги или просто посмотреть в окно и поразмышлять за чашкой хорошего кофе.</string>
+    <string name="cafe_1_short_description">Литературное кафе</string>
+    <string name="cafe_1_address">г. Ижевск, ул. Лихвинцева, 46</string>
+    <string name="cafe_1_working_hours">Пн — Пт: 09:00–22:00\nСб — Вс: 10:00–22:00</string>
+    <string name="cafe_1_category_id">cafes</string>
+    <string name="cafe_1_category_name">Кафе</string>
+
+    <!-- Кафе 2 -->
+    <string name="cafe_2_id">cafe_2</string>
+    <string name="cafe_2_name">Кофе Семь</string>
+    <string name="cafe_2_description">Кофе Семь – это самая первая кофейня Ижевска. С 2003 года, как только убрали строительные леса, она притягивает к себе неподражаемой атмосферой и ароматом кофейных зерен. Поэтому здесь, независимо от времени года и погоды за окном, всегда уютно и тепло.</string>
+    <string name="cafe_2_short_description">Первая городская кофейня</string>
+    <string name="cafe_2_address">г. Ижевск, ул. Красная, 133</string>
+    <string name="cafe_2_working_hours">Пн — Пт: 07:30–22:00\nСб — Вс: 08:30–22:00</string>
+    <string name="cafe_2_category_id">cafes</string>
+    <string name="cafe_2_category_name">Кафе</string>
+
+    <!-- Кафе 3 -->
+    <string name="cafe_3_id">cafe_3</string>
+    <string name="cafe_3_name">Турист</string>
+    <string name="cafe_3_description">Семья - самое главное в жизни человека. Поэтому создание вкусной уютной атмосферы для семейных встреч и развлечений является миссией нашего кафе.</string>
+    <string name="cafe_3_short_description">Семейное кафе</string>
+    <string name="cafe_3_address">г. Ижевск, ул. Коммунаров, 291</string>
+    <string name="cafe_3_working_hours">Ежедневно с 09:00 до 19:00</string>
+    <string name="cafe_3_category_id">cafes</string>
+    <string name="cafe_3_category_name">Кафе</string>
+
+    <!-- Кафе 4 -->
+    <string name="cafe_4_id">cafe_4</string>
+    <string name="cafe_4_name">Горячий пельмень</string>
+    <string name="cafe_4_description">Кафе «Горячий пельмень» — авторские пельмени ручной лепки из сердца Удмуртии. 19 видов блюд от классических пельменей и вареников до уникальных пельняней, а также супы и салаты</string>
+    <string name="cafe_4_short_description">Кафе-пельменная</string>
+    <string name="cafe_4_address">г. Ижевск, ул. Карла Маркса, 244</string>
+    <string name="cafe_4_working_hours">Ежедневно с 11:00 до 21:00</string>
+    <string name="cafe_4_category_id">cafes</string>
+    <string name="cafe_4_category_name">Кафе</string>
+
+    <!-- Ресторан 1 -->
+    <string name="rest_1_id">rest_1</string>
+    <string name="rest_1_name">Каре</string>
+    <string name="rest_1_description">Современный городской ресторан, завоевавший доверие и предпочтение своих гостей качеством кухни и обслуживания. Многие продукты эксклюзивно доставляются на кухню от фермерских хозяйств. Открытая кухня позволяет посетителям наблюдать за процессом приготовления.</string>
+    <string name="rest_1_short_description">Легендарный ресторан в Ижевске</string>
+    <string name="rest_1_address">г. Ижевск, ул. Красногеройская, 14</string>
+    <string name="rest_1_working_hours">Пн — Чт: 12.00-23.00\nПт: 12:00-04:00\nСб: 11:00-02:00\nВс: 11:00-23:00</string>
+    <string name="rest_1_category_id">restaurants</string>
+    <string name="rest_1_category_name">Рестораны</string>
+
+    <!-- Ресторан 2 -->
+    <string name="rest_2_id">rest_2</string>
+    <string name="rest_2_name">Brauplatz</string>
+    <string name="rest_2_description">Немецкая кухня в нашем ресторане особенно разнообразна и вкусна. На Ваш выбор традиционная Баварская кухня - швайнсхаксе и егершницель, традиционные колбаски из Германии - баварские, карривурст, кезекрайнер. А на десерт шеф-повар рекомендует полакомиться апфельштруделем.</string>
+    <string name="rest_2_short_description">Ресторан и пивоварня немецкой кухни</string>
+    <string name="rest_2_address">г. Ижевск, ул. Бородина, 25 (вход со стороны Центральной площади)</string>
+    <string name="rest_2_working_hours">Пн  —  Чт: 17:00 — 00:00\nПт: 17:00 — 02:00\nCб: 12:00 — 01:00\nВс: 16:00 — 00:00</string>
+    <string name="rest_2_category_id">restaurants</string>
+    <string name="rest_2_category_name">Рестораны</string>
+
+    <!-- Ресторан 3 -->
+    <string name="rest_3_id">rest_3</string>
+    <string name="rest_3_name">Panorama</string>
+    <string name="rest_3_description">PANORAMA — это ресторан на набережной Ижевского пруда. Проведите время со вкусом и с удовольствием, наслаждаясь авторской кухней, шикарными видами в одном из самых живописных мест города Ижевска.\nРесторан расположен в четырехзвездочном отеле, а это значит, что мы знаем все о стандартах высококлассного сервиса.</string>
+    <string name="rest_3_short_description">Ресторанно-гостиничный комплекс</string>
+    <string name="rest_3_address">г. Ижевск, Милиционная улица, 5</string>
+    <string name="rest_3_working_hours">Пн — Чт: 06:30 — 23:00\nПт: 06:30 — 00:00\nCб: 08:00 — 00:00\nВс: 08:00 — 23:00</string>
+    <string name="rest_3_category_id">restaurants</string>
+    <string name="rest_3_category_name">Рестораны</string>
+
+    <!-- Музей 1 -->
+    <string name="museum_1_id">museum_1</string>
+    <string name="museum_1_name">Музей оружия им. М. Т. Калашникова</string>
+    <string name="museum_1_description">Основная экспозиция музея представляет отечественную историю, ретроспективу производства и новые разработки стрелкового оружия.\nЕжегодно музей принимает более 230 тысяч посетителей. Это дети и взрослые, жители Удмуртии, России, ближнего и дальнего зарубежья, участники крупных международных соревнований, иностранные гости столицы Удмуртской Республики.</string>
+    <string name="museum_1_short_description">Музейно-выставочный комплекс стрелкового оружия имени М. Т. Калашникова</string>
+    <string name="museum_1_address">г. Ижевск, ул. Бородина, 19</string>
+    <string name="museum_1_working_hours">Вт — Ср: 11:00 — 19:00\nЧт: 11:00 — 21:00\nПт — Вс: 11:00–19:00\nСанитарный день: первый четверг месяца</string>
+    <string name="museum_1_category_id">museums</string>
+    <string name="museum_1_category_name">Музеи</string>
+
+    <!-- Музей 2 -->
+    <string name="museum_2_id">museum_2</string>
+    <string name="museum_2_name">Национальный музей Удмуртской Республики</string>
+    <string name="museum_2_description">Все о природе, истории, культуре Удмуртии за 10 тысяч лет в экспозиции, выставках, коллекциях и мероприятиях музея.\nМузей располагается в здании Арсенала Ижевского оружейного завода, памятнике промышленной архитектуры XIX века. Музей носит имя Кузебая Герда — удмуртского поэта, драматурга, просветителя, политического деятеля.</string>
+    <string name="museum_2_short_description">Национальный музей Удмуртской Республики имени Кузебая Герда</string>
+    <string name="museum_2_address">г. Ижевск, ул. Коммунаров, 287</string>
+    <string name="museum_2_working_hours">Вт — Ср: 10:00 — 18:00\nЧт: 13:00 — 21:00\nПт — Вс: 10:00 — 18:00</string>
+    <string name="museum_2_category_id">museums</string>
+    <string name="museum_2_category_name">Музеи</string>
+
+    <!-- Музей 3 -->
+    <string name="museum_3_id">museum_3</string>
+    <string name="museum_3_name">Центр истории спорта г. Ижевска</string>
+    <string name="museum_3_description">В музее функционируют 3 выставочных зала, в которых представлены более 3 тысяч предметов: фотографии, медали, кубки, спортивные снаряды, техника и многое другое. Все экспонаты оформлены в тематические экспозиции и отдельные витрины, посвященные различным видам спорта, известным спортсменам и традиционным Ижевским турнирам.</string>
+    <string name="museum_3_short_description">МБУ «Центр истории спорта г. Ижевска»</string>
+    <string name="museum_3_address">г. Ижевск, ул. Удмуртская, 267 к2</string>
+    <string name="museum_3_working_hours">Пн — Чт: 08:30 — 17:30\nПт: 08:30 — 16:30\nСб — Вс: Выходной\nПерерыв: 12:00 — 12:48</string>
+    <string name="museum_3_category_id">museums</string>
+    <string name="museum_3_category_name">Музеи</string>
+
+    <!-- Парк 1 -->
+    <string name="park_1_id">park_1</string>
+    <string name="park_1_name">Парк Горького</string>
+    <string name="park_1_description">Парк Горького – это известный и любимый несколькими поколениями горожан центр отдыха для всей семьи в самом сердце Ижевска. Здесь собираются жители всех возрастов, чтобы получить заряд эмоций на любимых аттракционах, посетить праздничные события и фестивали.</string>
+    <string name="park_1_short_description">Летний сад им. М. Горького</string>
+    <string name="park_1_address">г. Ижевск, ул. Милиционная улица, 4</string>
+    <string name="park_1_working_hours">Ежедневно с 10:00 до 22:00</string>
+    <string name="park_1_category_id">parks</string>
+    <string name="park_1_category_name">Парки</string>
+
+    <!-- Парк 2 -->
+    <string name="park_2_id">park_2</string>
+    <string name="park_2_name">Парк Кирова</string>
+    <string name="park_2_description">Парк Кирова – это самая большая в Ижевске лесопарковая территория, где горожане занимаются спортом, гуляют и посещают познавательные экскурсии. Зимой здесь самый большой каток в Удмуртии площадью 4,5 тыс. кв м. На территории парка находятся станции проката спортивного инвентаря, развлекательные локации для всей семьи, фудкорт, в лесной зоне - круглый год маршруты для скандинавской ходьбы, зимой - лыжные трассы.</string>
+    <string name="park_2_short_description">Парк культуры и отдыха им. С.М. Кирова</string>
+    <string name="park_2_address">г. Ижевск, ул. Кирова, 8а</string>
+    <string name="park_2_working_hours">Ежедневно с 10:00 до 22:00</string>
+    <string name="park_2_category_id">parks</string>
+    <string name="park_2_category_name">Парки</string>
+
+    <!-- Парк 3 -->
+    <string name="park_3_id">park_3</string>
+    <string name="park_3_name">Парк Космонавтов</string>
+    <string name="park_3_description">Парк Космонавтов расположен в Ижевске, рядом с кинотеатром \"Ударник\". Вместе они образуют культурный центр «Русский Дом». Территория парковой зоны небольшая, разделена несколькими аллеями. Между высокорослыми деревьями разбиты клумбы и цветники. Парк аттракционов работает в основном в летнее время, примерно с середины апреля - до конца сентября.</string>
+    <string name="park_3_short_description">Парк аттракционов</string>
+    <string name="park_3_address">г. Ижевск, Индустриальный район, м-н Буммаш</string>
+    <string name="park_3_working_hours">Ежедневно с 10:00 до 22:00</string>
+    <string name="park_3_category_id">parks</string>
+    <string name="park_3_category_name">Парки</string>
+
+    <string name="category_theaters_name">Театры</string>
+    <string name="category_theaters_id">theaters</string>
+    <string name="category_theaters_desc">Лучшие театры города</string>
+
+    <string name="category_cinemas_name">Кинотеатры</string>
+    <string name="category_cinemas_id">cinemas</string>
+    <string name="category_cinemas_desc">Современные кинотеатры</string>
+
+    <string name="category_cafes_name">Кафе</string>
+    <string name="category_cafes_id">cafes</string>
+    <string name="category_cafes_desc">Уютные кафе и кофейни</string>
+
+    <string name="category_restaurants_name">Рестораны</string>
+    <string name="category_restaurants_id">restaurants</string>
+    <string name="category_restaurants_desc">Популярные рестораны</string>
+
+    <string name="category_museums_name">Музеи</string>
+    <string name="category_museums_id">museums</string>
+    <string name="category_museums_desc">Интересные музеи</string>
+
+    <string name="category_parks_name">Парки</string>
+    <string name="category_parks_id">parks</string>
+    <string name="category_parks_desc">Красивые парки и зоны отдыха</string>
+
+    <string name="category_home_name">Главная</string>
+    <string name="category_home_id">home</string>
+
+    <string name="category_about_name">О приложении</string>
+    <string name="category_about_id">about</string>
+
+    <string name="category_settings_name">Настройки</string>
+    <string name="category_settings_id">settings</string>
+
+    <string name="recommendation_detail_route">recommendation/{recommendationId}</string>
+    <string name="recommendation_detail_title">Детали</string>
+    <string name="category_detail_route">category/{categoryId}/{categoryName}</string>
+    <string name="category_detail_title">Категория</string>
+
+    <string name="app_description">Это приложение поможет вам найти лучшие места в вашем городе: театры, кинотеатры, кафе, рестораны, музеи и парки. Мы собрали только проверенные заведения с высокими оценками посетителей.</string>
+    <string name="features_title">Особенности:</string>
+    <string name="features_list">• Актуальные адреса и часы работы\n• Подробные описания\n• Удобная навигация по категориям</string>
+
+    <string name="menu_title">Меню</string>
+    <string name="app_title">Популярные места в Ижевске</string>
+
+    <string name="detail_title">Детали</string>
+    <string name="back">Назад</string>
+    <string name="category_label">Категория</string>
+    <string name="address_label">Адрес</string>
+    <string name="working_hours_label">Часы работы</string>
+    <string name="description_label">Описание</string>
+</resources>
